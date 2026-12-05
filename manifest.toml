@@ -6,7 +6,7 @@ id = "localai"
 name = "LocalAI"
 description.en = "Run Large Language Models (LLM) locally"
 description.fr = "Exécutez des modèles linguistiques à grande échelle (LLM) localement"
-version = "4.12.1~ynh1"
+version = "5.2.0~ynh1"
 
 maintainers = []
 
@@ -44,10 +44,10 @@ ram.runtime = "4G"
     prefetch = false
     extract = false
     rename = "local-ai"
-    amd64.url = "https://github.com/mudler/LocalAI/releases/download/v4.12.1/local-ai-v4.12.1-linux-amd64"
-    amd64.sha256 = "a469b524a8451ca363c4692bd842e0913003fc69fefb01f63ca8df14691e6298"
-    arm64.url = "https://github.com/mudler/LocalAI/releases/download/v4.12.1/local-ai-v4.12.1-linux-arm64"
-    arm64.sha256 = "971f52f95681a7676aa3db4a671d95cffd8655ff06e3df4d25e0a366ce1b1668"
+    amd64.url = "https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-linux-amd64"
+    amd64.sha256 = "645de8b76d58095fe75f5965d29fd383738c0f0e79dcde008404fe7846e8068b"
+    arm64.url = "https://github.com/mudler/LocalAI/releases/download/v5.2.0/local-ai-v5.2.0-linux-arm64"
+    arm64.sha256 = "77055d82df1a71fabd884b4bd12bf8df3773cc14981eb10d9e0e621496692454"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = ".*-linux-amd64$"
