@@ -12,6 +12,7 @@ source /usr/share/yunohost/helpers
 ynh_script_progression "Restoring the app main directory..."
 
 ynh_restore "$install_dir"
+chmod 600 "$install_dir/data/addons/loopback-port"
 
 #=================================================
 # RESTORE THE DATA DIRECTORY
